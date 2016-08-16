@@ -19,7 +19,7 @@ Makes the robot stop moving.
 `(direction)`  
 Makes the robot spin indefinitely (see `tobor.go` for speed) until `tobor.stop` is called. Direction can be:
 * **0** — left
-* **1** — left
+* **1** — right
 
 ## Tobor.turn()
 `(direction,angle)`  
@@ -46,7 +46,7 @@ Relaxes the pincers to the the angle specified by `releaseAngle` in `tobor.setti
 Set each of the following, as functions, to listen for various collision events:
 * **`Tobor.on.wall`** — triggers when seeing or no longer seeing a wall
 * **`Tobor.on.ledge`** — triggers when seeing or no longer seeing a ledge
-* **`Tobor.on.cube`** — triggers when seeing or no longer seeing a cube
-The `value` can be:
+* **`Tobor.on.cube`** — triggers when seeing or no longer seeing a cube  
+The value of `value`can be:
 * **0** — seeing the object
 * **1** — no longer seeing the object
